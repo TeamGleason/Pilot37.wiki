@@ -9,7 +9,7 @@ The current version supports n GPIOs and 4 independent PWM channels.  Support fo
 The receiver implements a simplistic heartbeat/failsafe model in which regular heartbeats must be provided by a host or the receiver will go to it's failsafe state.  Currently the heartbeat timeout is set to 400 ms.  The 'config.c' can be used to set the name of the hardware so that host side software can know how many GPIOs/PWMs are on the device and what they're used for.  Making the firmware self-describing of the hardware resources is possible but was not pursued in this implementation.
 
 ## BLE Services
-### BLE Receiver
+### [BLE Receiver Service](https://github.com/TeamGleason/Pilot37/wiki/BLE-Receiver-Service)
 ### Battery Level
 Compliant with BLE Battery Level Service but currently returns only simulated battery state.  It remains a design question whether it should return receiver battery level or car/drone battery level or both.
 
