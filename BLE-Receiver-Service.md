@@ -17,4 +17,15 @@ This write-without-response characteristic consists of a single byte per configu
 
 #### PWM control (GUID 8e9f373b-d80c-0991-c44a-3dab1a06896c)
 
-This write-without-response characteristic consists of a half word per configured PWM output.  In the current configuration, a range of 0 to 20,000 to describe a PWM maximum period of 20ms.  To drive a servo with a 1.5ms pulse, the value of 1500 would be written for that output.   PWM settings are persistent until the device goes into failsafe when the values are set to their failsafe configuration.  Additionally, to reduce the interrupt rate for potential sequence change, PWM changes are only considered every 100 ms.
+This write-without-response characteristic consists of a half word per configured PWM output.  In the current configuration, a range of 0 to 20,000 to describe a PWM maximum period of 10ms.  To drive a servo with a 1.5ms pulse, the value of 1500 would be written for that output.   PWM settings are persistent until the device goes into failsafe when the values are set to their failsafe configuration.  Additionally, to reduce the interrupt rate for potential sequence change, PWM changes are only considered every 100 ms.
+
+Example data for controlling the truck motor:
+
+| Characteristic Value | Pulse | Action  |
+| -------------------- | ----- | ------  |
+| 1405                 | 1300  | Reverse |
+| 7805                 | 1400  |         |
+| DC05                 | 1500  | Neutral |
+| 4006                 | 1600  |         |
+| 7206                 | 1650  | Forward |
+
