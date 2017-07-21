@@ -24,21 +24,21 @@ Position car so wheels are off the ground, stably supported, no cables or device
 #### Verify Port 1, AKA Steering
 Select 4th Characteristic which has 373B in the Guid
 
-Write D007D005 to turn the steering servo
+Write 7206DC05 to turn the steering servo
 
-Write D005D005 to return the steering servo to neutral
+Write DC05DC05 to return the steering servo to neutral
 
 #### Verify Port 2, AKA Drive
 Select 4th Characteristic which has 373B in the Guid
 
-Write D005D007 to turn on the motor drive
+Write DC054006 to turn on the motor drive
 
-Write D005D005 to turn off the motor drive
+Write DC05DC05 to turn off the motor drive
 
 #### Verify Failsafe on disconnect
 Select 4th Characteristic which has 373B in the Guid
 
-Write D007D005 to turn the steering servo
+Write 7206DC05 to turn the steering servo
 
 Disconnect from the device
 
