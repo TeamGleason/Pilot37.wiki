@@ -1,8 +1,11 @@
 Attach LED to Port 1
+
 Attach Steering Servo to Port 2
+
 Attach Drive PWM to Port 3
 
 Connect to Device via name of Pilot 37 using NRF Connect (Android or iOS app)
+
 Connect to Unknown Service with big guid
 
 (Optional Debugger)
